@@ -2,7 +2,7 @@ Welcome to the BAM wiki!
 
 # BAM 1.0 
 
-BAM 1.0 is the initial release of BAM Announcements Manager, released in 2014 to bring powerful and stable announcements to MyBB 1.6 and 1.8 forums. This release was evaluated through a three month beta cycle prior to release, allowing for a very stable initial release. BAM 1.0 remains compatible with current MyBB versions, but this version of BAM is very old and currently unmaintained. 
+BAM 1.0 is the initial release of BAM Announcements Manager, released in 2014 to bring powerful and stable announcements to MyBB 1.6 and 1.8 forums. This version is currently tested compatible with current MyBB versions (1.8.24+), but is currently unmaintained. 
 
 # BAM 2.0
 
