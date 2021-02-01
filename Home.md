@@ -19,5 +19,6 @@ This is the next maintenance/bug fix release. You may track progress in the **is
 * Adjust alignment of ACP icons. 
 * Allow **MyBB Core** URLs to (mostly) work with Google SEO. (You must copy/paste the standard URLs into the announcement, NOT the Google SEO rewrites. However, an internal change has been made to enable this to work.)
 
-**Template Changes:** 1 (bam_announcement) 
+**Template Changes:** 1 (bam_announcement)
+
 **Language File Changes:** None. All existing 2.0+ language packs will be fully compatible with BAM 2.1. 
